@@ -1,0 +1,18 @@
+{
+  "baseline": {
+    "distance_m": 74.30995556543061,
+    "average_speed_mps": 1.2384992594238453,
+    "peak_slip_ratio": 0.95,
+    "risky_time_s": 7.2,
+    "final_x": 2.4685755935892337,
+    "final_y": 5.104694305064226
+  },
+  "adaptive": {
+    "distance_m": 68.7556233156608,
+    "average_speed_mps": 1.1459270552610141,
+    "peak_slip_ratio": 0.46788273442809575,
+    "risky_time_s": 5.050000000000001,
+    "final_x": 7.352137665036962,
+    "final_y": 3.40061218969474
+  }
+}
